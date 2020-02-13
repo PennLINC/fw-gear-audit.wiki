@@ -11,6 +11,20 @@ usage: fw-gear-audit [-h] --project PROJECT [PROJECT ...]
                             (--by-runs | --by-sequences)
 ```
 
+# Installation
+
+Using `pip`:
+
+```
+pip install -u fw-gear-audit
+```
+
+Locally:
+
+1. Clone this repository with `git clone https://github.com/PennBBL/fw-gear-audit.git`
+2. Navigate to the directory `cd fw-gear-audit`
+3. Install with pip locally `pip install -e .`
+
 # Goal
 You can run many analysis gears on Flywheel. Keeping track of these within a subject is easy with the GUI, but to view this data en masse requires the use of the SDK to loop over each subject and collect their gear run data. This becomes troublesome when, for example with fMRIPrep, there can be many runs of the same gear due to version updates, feature testing, incorrect configs, or random errors causing gears to crash.
 
